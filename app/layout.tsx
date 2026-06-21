@@ -4,7 +4,7 @@ import SessionProvider from './components/SessionProvider'
 import AuthProvider from './components/AuthProvider'
 
 export const metadata: Metadata = {
-  title: 'OtakuCase',
+  title: 'YopCase',
   description: 'Открывай кейсы и выигрывай скины CS:GO',
 }
 

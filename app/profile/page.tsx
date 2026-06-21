@@ -281,7 +281,7 @@ export default function ProfilePage() {
       </div>
 
       <nav style={{ position: 'relative', zIndex: 1, background: 'rgba(8,8,20,0.98)', borderBottom: '1px solid rgba(233,69,96,0.3)', padding: '0 24px', height: '70px', display: 'flex', alignItems: 'center', gap: '16px' }}>
-        <span onClick={() => router.push('/')} style={{ color: '#e84b6a', fontWeight: 'bold', fontSize: '20px', cursor: 'pointer' }}>OtakuCase</span>
+        <span onClick={() => router.push('/')} style={{ color: '#e84b6a', fontWeight: 'bold', fontSize: '20px', cursor: 'pointer' }}>YopCase</span>
         <span style={{ color: '#555' }}>→</span>
         <span style={{ color: '#888', fontSize: '14px' }}>Профиль</span>
       </nav>

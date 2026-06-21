@@ -268,7 +268,7 @@ export default function RoulettePage() {
         position: 'sticky', top: 0, zIndex: 100
       }}>
         <div onClick={() => router.push('/')} style={{ cursor: 'pointer', fontSize: '44px', letterSpacing: '-1px', padding: '8px 0' }} className="logo-glow">
-          OtakuCase
+          YopCase
         </div>
         <div style={{ display: 'flex', gap: '40px' }}>
           {([['/', 'Кейсы'], ['/upgrade', 'Апгрейд'], ['/roulette', 'Рулетка'], ['/contracts', 'Контракты']] as [string, string][]).map(([href, label]) => (

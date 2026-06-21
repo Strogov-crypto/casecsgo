@@ -51,7 +51,7 @@ export default function PaymentPage() {
   return (
     <main style={{ minHeight: '100vh', background: '#0f1021', color: 'white' }}>
       <nav style={{ background: '#16213e', borderBottom: '1px solid #1e2a4a', padding: '0 24px', height: '56px', display: 'flex', alignItems: 'center', gap: '16px' }}>
-        <span onClick={() => router.push('/')} style={{ color: '#e84b6a', fontWeight: 'bold', fontSize: '18px', cursor: 'pointer' }}>OtakuCase</span>
+        <span onClick={() => router.push('/')} style={{ color: '#e84b6a', fontWeight: 'bold', fontSize: '18px', cursor: 'pointer' }}>YopCase</span>
         <span style={{ color: '#555' }}>→</span>
         <span style={{ color: '#888', fontSize: '14px' }}>Пополнение баланса</span>
       </nav>

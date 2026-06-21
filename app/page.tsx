@@ -211,7 +211,7 @@ useEffect(() => {
           style={{ cursor: 'pointer', fontSize: '44px', fontWeight: '800', letterSpacing: '-1px', padding: '8px 0' }}
           className="logo-glow"
         >
-          OtakuCase
+          YopCase
         </div>
 
         <div style={{ display: 'flex', gap: '40px' }}>

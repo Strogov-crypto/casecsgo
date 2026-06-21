@@ -196,7 +196,7 @@ export default function UpgradePage() {
           background: 'linear-gradient(90deg, #ffffff 0%, #e94560 30%, #ff6b6b 60%, #ffffff 100%)',
           backgroundSize: '200% auto', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
           animation: 'shimmer 3s ease infinite',
-        }}>OtakuCase</span>
+        }}>YopCase</span>
         <div style={{ display: 'flex', gap: '30px' }}>
           {([['/', 'Кейсы'], ['/upgrade', 'Апгрейд'], ['/contracts', 'Контракты']] as [string, string][]).map(([href, label]) => (
             <span key={href} onClick={() => router.push(href)}

@@ -44,7 +44,7 @@ export default function PublicProfilePage() {
   return (
     <main style={{ minHeight: '100vh', background: '#0f1021', color: 'white', fontFamily: 'sans-serif' }}>
       <nav style={{ background: '#0a0a1a', borderBottom: '1px solid #1e2a4a', padding: '0 24px', height: '56px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <span onClick={() => router.push('/')} style={{ color: '#e94560', fontWeight: 'bold', fontSize: '20px', cursor: 'pointer' }}>OtakuCase</span>
+        <span onClick={() => router.push('/')} style={{ color: '#e94560', fontWeight: 'bold', fontSize: '20px', cursor: 'pointer' }}>YopCase</span>
         <button onClick={() => router.back()} style={{ background: 'rgba(233,69,96,0.1)', border: '1px solid rgba(233,69,96,0.3)', color: '#e94560', padding: '6px 16px', borderRadius: '8px', cursor: 'pointer', fontWeight: 'bold' }}>
           ← Назад
         </button>
